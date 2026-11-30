@@ -27,4 +27,4 @@
 
 ## How to get a real report
 
-Use the ZeroDrift skill on Agensi ($49): https://agensi.io/skills/zerodrift-long-horizon-agent-execution-controller
+Use the ZeroDrift skill on Agensi (Free): https://agensi.io/skills/zerodrift-long-horizon-agent-execution-controller

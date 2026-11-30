@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large files and binaries
+*.pbix
+*.zip
+*.csv
+*.parquet
+*.bin
+*.exe
+*.dll
+*.so

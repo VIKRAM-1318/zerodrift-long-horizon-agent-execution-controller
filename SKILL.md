@@ -12,7 +12,7 @@ Run a 50-step engineering job with an AI agent and know, at every step, exactly 
 
 **Agensi:** https://agensi.io/skills/zerodrift-long-horizon-agent-execution-controller.
 
-**GitHub:** no public repo for this skill yet. A local staging folder exists under `github-repos-to-push/<slug>/` with a README and sample output, but it has not been published to GitHub — do not link a repo URL that returns 404.
+**GitHub:** https://github.com/VIKRAM-1318/zerodrift-long-horizon-agent-execution-controller
 
 ## Who this is for
 

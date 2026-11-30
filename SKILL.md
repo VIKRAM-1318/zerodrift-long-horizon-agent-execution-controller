@@ -1,3 +1,4 @@
+---
 name: "ZeroDrift — Long-Horizon Agent Execution Controller"
 description: Controls 50+ step engineering workflows with a hash-chained state ledger, atomic checkpoints, invariant gates and deterministic rollback.
 version: 1.1.0
@@ -61,7 +62,7 @@ In this example the run completes all 50 steps with five checkpoints, one drift 
 ## How this rework changed the skill
 
 - Senior rework (see CHANGELOG.md and REWORK-NOTES.md): a plain-English one-line promise, a named buyer, a concrete fictional sample input, and an explicit limits section were added at the top.
-- The core workflow below is unchanged from the live version — same mission, same steps, same verdicts, same slug, same slug.
+- The core workflow below is unchanged from the live version — same mission, same steps, same verdicts, same slug.
 - No uses, reviews, or results are claimed. All sample numbers are fictional and labelled as such.
 
 ## Mission and exact trigger boundary
